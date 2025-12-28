@@ -1,0 +1,7 @@
+{
+  "name": "GrAtech-X",
+  "description": "A centralized, multi-agent AI backbone control system featuring a unified chat interface, real-time system monitoring, and centralized memory management.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
